@@ -1,0 +1,46 @@
+# ---- Java / Maven ----
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+
+# ---- IDE ----
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+
+# ---- Node / 前端 ----
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- 环境变量与密钥（最重要的一行） ----
+.env
+.env.*
+*.env
+application-local.yml
+application-local.properties
+*.pem
+*.key
+secrets/
+
+# ---- 日志与临时文件 ----
+logs/
+*.log
+*.tmp
+*.bak
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
